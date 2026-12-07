@@ -1,0 +1,13 @@
+{
+  "name": "edgetunnel-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-pages.mjs",
+    "check": "node --check _worker.js && node --check scripts/build-pages.mjs && node --check test/pages.test.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
